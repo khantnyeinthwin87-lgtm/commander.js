@@ -64,6 +64,7 @@ For information about terms used in this document see: [terminology](./docs/term
 npm install commander
 ```
 
+
 ## Quick Start
 
 You write code to describe your command line interface.
@@ -521,7 +522,7 @@ $ custom --list x,y,z
 You can specify (sub)commands using `.command()` or `.addCommand()`. There are two ways these can be implemented: using an `.action()` handler attached to the command; or as a stand-alone executable file. (More detail about this later.)
 
 Subcommands may be nested. Example file: [nestedCommands.js](./examples/nestedCommands.js).
-
+k
 In the first parameter to `.command()` you specify the command name. You may append the command-arguments after the command name, or specify them separately using `.argument()`. The arguments may be `<required>` or `[optional]`, and the last argument may also be `variadic...`.
 
 You can use `.addCommand()` to add an already configured subcommand to the program.
